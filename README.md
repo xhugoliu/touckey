@@ -2,7 +2,7 @@
 
 # Touckey
 
-**简体中文** · [English](#en)
+<p align="center"><a href="#en">English</a></p>
 
 Touckey 是一个 Android 应用，可将手机变成面向桌面系统的可编程触屏输入表面，并通过标准 Bluetooth HID 输出键盘、鼠标和媒体控制。
 
@@ -29,7 +29,7 @@ Touckey 是一个 Android 应用，可将手机变成面向桌面系统的可编
 
 # Touckey
 
-[简体中文](#zh) · **English**
+<p align="center"><a href="#zh">简体中文</a></p>
 
 Touckey is an Android app that turns a phone into a programmable touchscreen input surface for desktop systems, outputting keyboard, mouse, and media controls over standard Bluetooth HID.
 
