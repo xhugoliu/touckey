@@ -1,4 +1,8 @@
+<a id="zh"></a>
+
 # Touckey
+
+**简体中文** · [English](#en)
 
 Touckey 是一个 Android 应用，可将手机变成面向桌面系统的可编程触屏输入表面，并通过标准 Bluetooth HID 输出键盘、鼠标和媒体控制。
 
@@ -17,4 +21,31 @@ Touckey 是一个 Android 应用，可将手机变成面向桌面系统的可编
 
 ## 许可证
 
-MIT
+[MIT](./LICENSE)
+
+---
+
+<a id="en"></a>
+
+# Touckey
+
+[简体中文](#zh) · **English**
+
+Touckey is an Android app that turns a phone into a programmable touchscreen input surface for desktop systems, outputting keyboard, mouse, and media controls over standard Bluetooth HID.
+
+## Documentation
+
+- [docs/README.md](./docs/README.md)
+- [docs/product-direction.md](./docs/product-direction.md)
+- [docs/mvp-roadmap.md](./docs/mvp-roadmap.md)
+- [docs/architecture-outline.md](./docs/architecture-outline.md)
+
+## Development
+
+- Open the project root in Android Studio
+- Ensure the Android SDK is installed locally and provide `local.properties` or `ANDROID_HOME`
+- Run `./gradlew help` first to verify the Gradle Wrapper
+
+## License
+
+[MIT](./LICENSE)
